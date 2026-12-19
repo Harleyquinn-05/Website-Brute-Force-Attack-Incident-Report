@@ -27,7 +27,7 @@ See [`incident-report/security-incident-report.md`](incident-report/security-inc
 See [`remediation/brute-force-prevention.md`](remediation/brute-force-prevention.md).
 
 ## Evidence Sources
-- Coursera activity scenario and supplied tcpdump traffic log.
+- activity scenario and supplied tcpdump traffic log.
 - Supplied reading: “How to read the tcpdump traffic log.”
 
 ## Scope and Disclaimer
